@@ -1,4 +1,4 @@
-# **Subject Supported**
+**Subject Supported**
 
 We currently support 16 subjects namely
 
