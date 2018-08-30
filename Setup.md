@@ -1,4 +1,4 @@
-# **Setup Project**
+**Setup Project**
 
 * Fork or clone project 
 * `php artisan composer update`
