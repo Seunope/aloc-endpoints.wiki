@@ -1,4 +1,4 @@
-# **API call Examples**
+**API call Examples**
 
 Get a question
 
