@@ -11,6 +11,6 @@ You can focus on building great apps for students with unlimited access to API c
 
 ## Features
 * Make API call for one question
-* Make API call for maximum of 7 questions
+* Make API call for maximum of 40 questions
 * Make API calls to report typographical error, wrong answer
 
