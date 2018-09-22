@@ -6,7 +6,11 @@ Get a question
 
 https://questions.aloc.ng/api/q?subject=chemistry
 
-Get several questions
+Get many questions (returns 40)
+
+https://questions.aloc.ng/api/m?subject=chemistry
+
+Get several questions (limit 40)
 
 https://questions.aloc.ng/api/q/7?subject=chemistry
 
