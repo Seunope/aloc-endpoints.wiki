@@ -14,6 +14,10 @@ Get several questions (limit 40)
 
 https://questions.aloc.ng/api/q/7?subject=chemistry
 
+https://questions.aloc.ng/api/m/7?subject=chemistry
+
+#### Please note: When you use 'q' in query, the question limit is 7 while 'm' is 40
+
 Get a question by year
 
 https://questions.aloc.ng/api/q?subject=chemistry&year=2005
