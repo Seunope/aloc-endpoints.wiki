@@ -1,5 +1,5 @@
 ## **Get Access Token**
-Create a free account at https://questions.aloc.ng[https://questions.aloc.ng]  On your dashboard, retrieve Access Token that will be attached to each API call.
+Create a free account at https://questions.aloc.ng  On your dashboard, retrieve Access Token that will be attached to each API call.
 
 A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 
