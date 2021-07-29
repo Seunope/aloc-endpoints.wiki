@@ -1,7 +1,31 @@
 
+## **Get Access Token**
+Create a free account at https://questions.aloc.ng[https://questions.aloc.ng]  On your dashboard, retrieve Access Token that will be attached to each API calls.
+
+A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
+
+A complete example
+
+ fetch("https://questions.aloc.ng/api/v2/q?subject=chemistry",
+    {
+        headers: {
+          'Accept': 'application/json',
+          'Content-Type': 'application/json',
+          'AccessToken': 'ALOC-78bfe77b49fb3e407bf8'
+        },
+        method: "GET",
+    })
+    .then(function(res){ console.log(res) })
+    .catch(function(res){ console.log(res) })
+
+## **API Access**
+
+There is a free 7,000 APIs call available when you sign up. Upgrade your account you get up to  70,000 free API calls. For more details visit https://questions.aloc.ng[https://questions.aloc.ng] 
+
+
 ## **Get Questions**
 
-The '**GET**' request uses the following parameters in API calls: '**subject**', '**type**' and '**year**'. Please note, for 'GET' API request, **subject parameter is compulsory**. For example `https://questions.aloc.ng/api/q?subject=chemistry`
+The '**GET**' request uses the following parameters in API calls: '**subject**', '**type**' and '**year**'. Please note, for 'GET' API request, **subject parameter is compulsory**. For example `https://questions.aloc.ng/api/v2/q?subject=chemistry` Don't forget to add the access token as shown above.
 
 ### Sample parameters value
 
@@ -12,7 +36,7 @@ The '**GET**' request uses the following parameters in API calls: '**subject**',
 **year**: 2001, 2002, 2003...2013
 
 ## **Report Questions**
-There are cases where a particular return request has typographical error in question or options, you can make a '**POST**' request to report question. You can also report wrong answer or poorly explained solution. For example   `https://questions.aloc.ng/api/r?subject=chemistry&question_id=238`
+There are cases where a particular return request has a typographical error in question or options, you can make a '**POST**' request to report the question. You can also report wrong answers or poorly explained solutions. For example   `https://questions.aloc.ng/api/r?subject=chemistry&question_id=238`
 
 The supported parameters are 'subject', 'question_id', 'message', 'full_name', 'type'. The **compulsory parameters are 'subject' and 'question_id'**
 
