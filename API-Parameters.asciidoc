@@ -1,12 +1,12 @@
 
 ## **Get Access Token**
-Create a free account at https://questions.aloc.ng[https://questions.aloc.ng]  On your dashboard, retrieve Access Token that will be attached to each API call.
+Create a free account at https://questions.aloc.com.ng[https://questions.aloc.com.ng]  On your dashboard, retrieve Access Token that will be attached to each API call.
 
 A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 
 A complete example
 
- fetch("https://questions.aloc.ng/api/v2/q?subject=chemistry",
+ fetch("https://questions.aloc.com.ng/api/v2/q?subject=chemistry",
     {
         headers: {
           'Accept': 'application/json',
@@ -20,12 +20,12 @@ A complete example
 
 ## **API Access**
 
-There is a free 7,000 APIs call available when you sign up. Upgrade your account you get up to  70,000 free API calls. For more details visit https://questions.aloc.ng[https://questions.aloc.ng] 
+There is a free 7,000 APIs call available when you sign up. Upgrade your account you get up to  70,000 free API calls. For more details visit https://questions.aloc.com.ng[https://questions.aloc.com.ng] 
 
 
 ## **Get Questions**
 
-The '**GET**' request uses the following parameters in API calls: '**subject**', '**type**' and '**year**'. Please note, for 'GET' API request, **subject parameter is compulsory**. For example `https://questions.aloc.ng/api/v2/q?subject=chemistry` Don't forget to add the access token as shown above.
+The '**GET**' request uses the following parameters in API calls: '**subject**', '**type**' and '**year**'. Please note, for 'GET' API request, **subject parameter is compulsory**. For example `https://questions.aloc.com.ng/api/v2/q?subject=chemistry` Don't forget to add the access token as shown above.
 
 ### Sample parameters value
 
@@ -36,7 +36,7 @@ The '**GET**' request uses the following parameters in API calls: '**subject**',
 **year**: 2001, 2002, 2003...2013
 
 ## **Report Questions**
-There are cases where a particular return request has a typographical error in question or options, you can make a '**POST**' request to report the question. You can also report wrong answers or poorly explained solutions. For example   `https://questions.aloc.ng/api/r?subject=chemistry&question_id=238`
+There are cases where a particular return request has a typographical error in question or options, you can make a '**POST**' request to report the question. You can also report wrong answers or poorly explained solutions. For example   `https://questions.aloc.com.ng/api/r?subject=chemistry&question_id=238`
 
 The supported parameters are 'subject', 'question_id', 'message', 'full_name', 'type'. The **compulsory parameters are 'subject' and 'question_id'**
 
@@ -57,24 +57,24 @@ The supported parameters are 'subject', 'question_id', 'message', 'full_name', '
 * Answer => 6
 * Solution => 7
 
-For example if I want to report a question, I make the post API call like this
+For example, if I want to report a question, I make the post API call like this
 
-`https://questions.aloc.ng/api/r?subject=chemistry&question_id=23&type=1`
+`https://questions.aloc.com.ng/api/r?subject=chemistry&question_id=23&type=1`
 
 I report option B like this
 
-`https://questions.aloc.ng/api/r?subject=chemistry&question_id=23&type=3`
+`https://questions.aloc.com.ng/api/r?subject=chemistry&question_id=23&type=3`
 
-**message** : A short description why you flagged a question
+**message** : A short description of why you flagged a question
 
-Example => "_Hope_ was spelt wrongly in this question"
+Example => "_Hope_ was spelled wrongly in this question"
         => "I totally disagree, the answer to the question is A because..."
 
-`https://questions.aloc.ng/api/r?subject=chemistry&question_id=23&message="the answer you provided is wrong"`
+`https://questions.aloc.com.ng/api/r?subject=chemistry&question_id=23&message="the answer you provided is wrong"`
 
 A complete example
 
- fetch("https://questions.aloc.ng/api/r",
+ fetch("https://questions.aloc.com.ng/api/r",
     {
         headers: {
           'Accept': 'application/json',
