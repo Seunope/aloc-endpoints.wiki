@@ -1,11 +1,11 @@
 ## **Get Access Token**
-Create a free account at https://questions.aloc.ng  On your dashboard, retrieve Access Token that will be attached to each API call.
+Create a free account at https://questions.aloc.com.ng  On your dashboard, retrieve Access Token that will be attached to each API call.
 
 A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 
 A complete example
   
- `fetch("https://questions.aloc.ng/api/v2/q?subject=chemistry",
+ `fetch("https://questions.aloc.com.ng/api/v2/q?subject=chemistry",
     {
         headers: {
           'Accept': 'application/json',
@@ -26,32 +26,32 @@ Get a question
 **NOTE: Always add Access Token as shown above in each API call** 
 
 
-https://questions.aloc.ng/api/v2/q?subject=chemistry
+https://questions.aloc.com.ng/api/v2/q?subject=chemistry
 
 Get many questions (returns 40)
 
-https://questions.aloc.ng/api/v2/m?subject=chemistry
+https://questions.aloc.com.ng/api/v2/m?subject=chemistry
 
 Get several questions (limit 40)
 
-https://questions.aloc.ng/api/v2/q/7?subject=chemistry
+https://questions.aloc.com.ng/api/v2/q/7?subject=chemistry
 
-https://questions.aloc.ng/api/v2/q/25?subject=chemistry
+https://questions.aloc.com.ng/api/v2/q/25?subject=chemistry
 
 Get a question by year
 
-https://questions.aloc.ng/api/v2/q?subject=chemistry&year=2005
+https://questions.aloc.com.ng/api/v2/q?subject=chemistry&year=2005
 
 Get a question by exam type
 
-https://questions.aloc.ng/api/v2/q?subject=chemistry&type=utme
+https://questions.aloc.com.ng/api/v2/q?subject=chemistry&type=utme
 
 Get a question by type and year
 
-https://questions.aloc.ng/api/v2/q?subject=chemistry&year=2010&type=utme
+https://questions.aloc.com.ng/api/v2/q?subject=chemistry&year=2010&type=utme
 
 Get question by id and subject
 
-https://questions.aloc.ng/api/v2/q-by-id/1?subject=chemistry
+https://questions.aloc.com.ng/api/v2/q-by-id/1?subject=chemistry
 
-For more detailed examples visit https://questions.aloc.ng
+For more detailed examples visit https://questions.aloc.com.ng
