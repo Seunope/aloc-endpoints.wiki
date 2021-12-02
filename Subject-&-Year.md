@@ -20,4 +20,4 @@ We currently support 17 subjects namely
     Current Affairs => [2013] _query with post-utme-aaua_
     History => [2013] _query with post-utme-aaua_
 
-We are open for questions contribution from the general public. Send us a mail at talk@aloc.ng. Our team is also working on another open source project that will allow the general public edit and upload questions with ease.
+We are open to questions about contributions from the general public. Send us a mail at aloc.mass@gmail.com. Our team is also working on another open source project that will allow the general public edit and upload questions with ease.
