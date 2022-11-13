@@ -28,9 +28,13 @@ Get a question
 
 https://questions.aloc.com.ng/api/v2/q?subject=chemistry
 
-Get many questions (returns 40)
+Get many questions (returns 40 by default)
 
 https://questions.aloc.com.ng/api/v2/m?subject=chemistry
+
+Get many questions (limit 120)
+
+https://questions.aloc.com.ng/api/v2/m/100?subject=chemistry
 
 Get several questions (limit 40)
 
