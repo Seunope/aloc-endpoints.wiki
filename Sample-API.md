@@ -3,25 +3,40 @@ Create a free account at https://questions.aloc.com.ng  On your dashboard, retri
 
 A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 
-A complete example
-  
- `fetch("https://questions.aloc.com.ng/api/v2/q?subject=chemistry",
-    {
-        headers: {
-          'Accept': 'application/json',
-          'Content-Type': 'application/json',
-          'AccessToken': 'ALOC-78bfe77b49fb3e407bf8'
-        },
-        method: "GET",
-    })
-    .then(function(res){ console.log(res) })
-    .catch(function(res){ console.log(res) })`
+## A sample code
 
-## **API call Examples**
+
+    `fetch('https://questions.aloc.com.ng/api/v2/q?subject=chemistry', {
+      headers: {
+        Accept: 'application/json',
+        'Content-Type': 'application/json',
+        AccessToken: 'ALOC-78bfe77b49fb3e407bf8',
+      },
+      method: 'GET',
+    })
+      .then(response => response.json())
+      .then(data => {
+        console.log('data', data);
+      })
+      .catch(error => {
+        console.log('error', error);
+      });`
+
+## Complete example
+  
+![A full example](https://res.cloudinary.com/aloc-ng/image/upload/v1687019937/ALOC-Questions/Screenshot_2023-06-17_at_17.36.03_adncfs.png)
+
+
+## API Response sample
 
 Get a question
 
-![ALOC API Sample](https://camo.githubusercontent.com/ea808b70e6053d8070cf6b75f294d0edcc7f1c9bbc7ee04fdfc00d73dead16fc/68747470733a2f2f616c6f632e6e672f61737365742f696d616765732f6f74686572732f616c6f632d6170692d73616d706c652e706e67)
+https://questions.aloc.com.ng/api/v2/q?subject=chemistry
+
+![Sample response](https://camo.githubusercontent.com/bbd478af798a9635fd29974fb55d1b8b2170e70f7f891bec075d7950204f26cc/68747470733a2f2f616c6f632e636f6d2e6e672f61737365742f696d616765732f6f74686572732f616c6f632d6170692d73616d706c652e706e67)
+
+
+## **API call Examples**
 
 **NOTE: Always add Access Token as shown above in each API call** 
 
