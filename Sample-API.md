@@ -6,7 +6,7 @@ A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 ## A sample code
 
 
-    `fetch('https://questions.aloc.com.ng/api/v2/q?subject=chemistry', {
+    fetch('https://questions.aloc.com.ng/api/v2/q?subject=chemistry', {
       headers: {
         Accept: 'application/json',
         'Content-Type': 'application/json',
@@ -20,7 +20,7 @@ A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
       })
       .catch(error => {
         console.log('error', error);
-      });`
+      });
 
 ## Complete example
   
