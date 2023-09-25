@@ -35,6 +35,9 @@ https://questions.aloc.com.ng/api/v2/q?subject=chemistry
 
 ![Sample response](https://camo.githubusercontent.com/bbd478af798a9635fd29974fb55d1b8b2170e70f7f891bec075d7950204f26cc/68747470733a2f2f616c6f632e636f6d2e6e672f61737365742f696d616765732f6f74686572732f616c6f632d6170692d73616d706c652e706e67)
 
+## **Post APIs Doc**
+
+https://documenter.getpostman.com/view/1319216/2s9YCBuA3V
 
 ## **API call Examples**
 
