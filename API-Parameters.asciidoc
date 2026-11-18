@@ -1,8 +1,8 @@
+> ⚠️ **DEPRECATED (Sunset August 1, 2027):** Legacy `questions.aloc.com.ng` has been upgraded to **[ALOC Station (aloc.com.ng)](https://aloc.com.ng?utm_source=github_wiki)** — featuring 13,800+ verified 1988–2026 questions, L2 topic/difficulty metadata, 95.5% step-by-step AI explanations, Python SDK (`pip install aloc-sdk`), TypeScript SDK (`@massteck/aloc-sdk`), and MCP Server. Read the **[5-Minute Migration Guide →](https://aloc.com.ng/docs/migration?utm_source=github_wiki)**.
 
 ## **Get Access Token**
 Create a free account at https://questions.aloc.com.ng[https://questions.aloc.com.ng]  On your dashboard, retrieve Access Token that will be attached to each API call.
 
-> ⚠️ **DEPRECATED (Sunset August 1, 2027):** Legacy `questions.aloc.com.ng` has been upgraded to **[ALOC Station (aloc.com.ng)](https://aloc.com.ng?utm_source=github_wiki)** — featuring 13,800+ verified 1988–2026 questions, L2 topic/difficulty metadata, 95.5% step-by-step AI explanations, Python SDK (`pip install aloc-sdk`), TypeScript SDK (`@massteck/aloc-sdk`), and MCP Server. Read the **[5-Minute Migration Guide →](https://aloc.com.ng/docs/migration?utm_source=github_wiki)**.
 
 A sample Access Token should look like this `ALOC-78bfe77b49fb3e407bf8`
 
