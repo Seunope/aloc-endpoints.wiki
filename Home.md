@@ -2,6 +2,8 @@
 
 Welcome to the aloc-endpoints wiki!
 
+> ⚠️ **DEPRECATED (Sunset August 1, 2027):** Legacy `questions.aloc.com.ng` has been upgraded to **[ALOC Station (aloc.com.ng)](https://aloc.com.ng?utm_source=github_wiki)** — featuring 13,800+ verified 1988–2026 questions, L2 topic/difficulty metadata, 95.5% step-by-step AI explanations, Python SDK (`pip install aloc-sdk`), TypeScript SDK (`@massteck/aloc-sdk`), and MCP Server. Read the **[5-Minute Migration Guide →](https://aloc.com.ng/docs/migration?utm_source=github_wiki)**.
+
 # **Introduction**
 
 This app gives developers and educators access to our questions via APIs call. They get free access to over 5,000 past questions for UTME, WASSCE, POST-UTME
